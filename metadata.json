@@ -1,0 +1,5 @@
+{
+  "name": "RoboAvatar Gen",
+  "description": "Transform your selfies into futuristic robot avatars using Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": []
+}
